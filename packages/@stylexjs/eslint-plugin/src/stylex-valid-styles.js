@@ -511,7 +511,7 @@ const stylexValidStyles = {
                 } as $ReadOnly<Rule.ReportDescriptor>);
               }
             } else {
-              const ruleCheck = pseudoClassesAndAtRules(key, variables);
+              const ruleCheck = allModifiers(key, variables);
 
               if (ruleCheck !== undefined) {
                 return context.report({
